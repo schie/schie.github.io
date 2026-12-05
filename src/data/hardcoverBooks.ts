@@ -16,11 +16,37 @@ export type FinishedHardcoverBook = HardcoverBook & {
 
 export const currentlyReading: HardcoverBook[] = [
   {
-    title: "Oathbringer",
-    slug: "oathbringer",
+    title: "Rhythm of War",
+    slug: "rhythm-of-war",
     author: "Brandon Sanderson",
     imageUrl:
-      "https://assets.hardcover.app/edition/30455612/1deeb21c2576843fe4556815fea2eb784e406908.jpeg",
+      "https://assets.hardcover.app/edition/26332868/ca7c2f58-409f-4dbf-8d69-7d94cf302d5f.jpg",
+  },
+  {
+    title: "The Wild Robot Protects",
+    slug: "the-wild-robot-protects",
+    author: "Peter  Brown",
+    imageUrl:
+      "https://assets.hardcover.app/editions/31178369/8828697e-f0da-4378-9fa4-fb2ce31488cb.jpg",
+  },
+];
+
+export const recentlyFinished: FinishedHardcoverBook[] = [
+  {
+    title: "Between Two Fires",
+    slug: "between-two-fires-2012",
+    author: "Christopher Buehlman",
+    imageUrl:
+      "https://assets.hardcover.app/edition/31226759/b5c11857-846b-41d8-bb3f-d10d18ffa30c.png",
+    finishedDate: "2026-12-03",
+  },
+  {
+    title: "Shadows for Silence in the Forests of Hell",
+    slug: "shadows-for-silence-in-the-forests-of-hell",
+    author: "Brandon Sanderson, Kate Reading",
+    imageUrl:
+      "https://assets.hardcover.app/editions/30390603/8436679013636856.jpg",
+    finishedDate: "2026-12-03",
   },
   {
     title: "Hollywood, Ending",
@@ -28,6 +54,15 @@ export const currentlyReading: HardcoverBook[] = [
     author: "John Green",
     imageUrl:
       "https://assets.hardcover.app/edition/33119104/9cc09f8024d21a65ab0d1964da1eb166d557e727.jpeg",
+    finishedDate: "2026-11-26",
+  },
+  {
+    title: "Dawnshard",
+    slug: "dawnshard",
+    author: "Brandon Sanderson",
+    imageUrl:
+      "https://assets.hardcover.app/editions/30399386/5228262192790232.jpg",
+    finishedDate: "2026-11-26",
   },
   {
     title: "The Wild Robot Escapes",
@@ -35,55 +70,14 @@ export const currentlyReading: HardcoverBook[] = [
     author: "Peter  Brown",
     imageUrl:
       "https://assets.hardcover.app/external_data/4493892/bfd744e05ce80215698c029a4314375ec119fc35.jpeg",
-  },
-];
-
-export const recentlyFinished: FinishedHardcoverBook[] = [
-  {
-    title: "The Girl Who Looked Up",
-    slug: "the-girl-who-looked-up",
-    author: "Brandon Sanderson, Alexis Hernandez, Justin Hernandez",
-    imageUrl:
-      "https://assets.hardcover.app/edition/33061056/75a1e5a5-1308-4846-9887-3b7426d9893d.jpg",
-    finishedDate: "2026-11-11",
+    finishedDate: "2026-11-26",
   },
   {
-    title: "The Dog and the Dragon",
-    slug: "the-dog-and-the-dragon",
-    author: "Brandon Sanderson, Howard Lyon",
-    imageUrl:
-      "https://assets.hardcover.app/edition/33061053/bcfe38b1-de5d-4765-bafc-d4b8e2221b51.jpg",
-    finishedDate: "2026-11-11",
-  },
-  {
-    title: "The ChasmFriends Get A Pet",
-    slug: "the-chasmfriends-get-a-pet",
-    author: "Dan Wells, Anna Earley",
-    imageUrl:
-      "https://assets.hardcover.app/edition/33365983/131a1acb-3a26-4bb2-a73f-b1a1e5dffe9c.jpg",
-    finishedDate: "2026-11-11",
-  },
-  {
-    title: "Edgedancer",
-    slug: "edgedancer",
-    author: "Brandon Sanderson, Ben McSweeney, Isaac Stewart",
-    imageUrl:
-      "https://assets.hardcover.app/editions/31450038/7628632503626287.jpg",
-    finishedDate: "2026-11-11",
-  },
-  {
-    title: "Wandersail",
-    slug: "wandersail",
-    author: "Brandon Sanderson, Steve Argyle",
-    imageUrl:
-      "https://assets.hardcover.app/edition/33374804/db10182d-c31a-431b-a363-88b8cea72d12.jpg",
-    finishedDate: "2026-11-11",
-  },
-  {
-    title: "Words of Radiance",
-    slug: "words-of-radiance",
+    title: "Oathbringer",
+    slug: "oathbringer",
     author: "Brandon Sanderson",
-    imageUrl: "https://assets.hardcover.app/edition/419923/7428154-L.jpg",
-    finishedDate: "2026-11-10",
+    imageUrl:
+      "https://assets.hardcover.app/edition/30455612/1deeb21c2576843fe4556815fea2eb784e406908.jpeg",
+    finishedDate: "2026-11-24",
   },
 ];
